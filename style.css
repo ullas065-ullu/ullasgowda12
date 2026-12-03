@@ -8,13 +8,13 @@
 }
 
 :root {
-  --bg: #050b0b;
-  --surface: #0c1715;
-  --green: #00ff9c;
-  --green-light: #5cffc2;
-  --text: #f0fff8;
-  --muted: #a5b9b0;
-  --border: rgba(0, 255, 156, 0.22);
+  --bg: #020604;
+  --surface: #07140e;
+  --green: #00ff00;
+  --green-light: #39ff14;
+  --text: #ffffff;
+  --muted: #c0d0c5;
+  --border: rgba(0, 255, 0, 0.65);
 }
 
 body {
